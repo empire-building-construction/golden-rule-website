@@ -1,0 +1,1 @@
+The public Golden Rule Construction website (goldenruleconst.com), served by GitHub Pages. Golden Rule is part of Empire Building Construction. The working copy lives in the brain at projects/golden-rule-website/; every edit goes to both.
